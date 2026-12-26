@@ -1,0 +1,7 @@
+# Ignore everything in the folder
+*
+
+# Except the .gitignore file itself and your specific notebook
+!.gitignore
+!notebooks/
+!notebooks/01_data_cleaning.ipynb
